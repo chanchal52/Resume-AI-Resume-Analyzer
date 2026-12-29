@@ -4,6 +4,7 @@
 An intelligent resume analysis and job matching system
 using Natural Language Processing (NLP), semantic
 embeddings, and hybrid similarity scoring.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chanchal52/Resume-AI-Resume-Analyzer/blob/main/resumeanaylzer.ipynb)
 
 ## Overview
 
